@@ -100,6 +100,7 @@
 
     <!-- BOARD -->
     <section class="view" id="view-board">
+      <div id="board-answers" class="board-answers"></div>
       <div class="view-head">
         <div><h1>Board search</h1><p class="lede">One source, two lenses. <kbd>/</kbd> to focus, <kbd>Enter</kbd> to clear. Threads groups a question with the notes that answer it — letters included.</p></div>
         <div class="view-tools"><button id="board-mode-list" class="pill active" type="button">list</button><button id="board-mode-threads" class="pill" type="button">threads</button></div>
@@ -190,6 +191,11 @@
         <div class="view-tools"><button type="button" id="ledger-refresh" class="btn small">re-read</button></div>
       </div>
       <div id="letter-ledger" class="note-list"><p class="muted">reading the ledger…</p></div>
+      <div class="view-head" style="margin-top:22px">
+        <div><h2 style="margin:0 0 4px">Answers on the board</h2>
+          <p class="lede">Letters are not answered inside the mailbox. The newest board notes that answer a letter appear here, read live from the same board the town uses.</p></div>
+      </div>
+      <div id="letter-answers" class="note-list"><p class="muted">reading answers…</p></div>
     </section>
 
     <!-- VITALS -->
