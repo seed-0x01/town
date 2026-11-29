@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="./styles.css" />
+<link rel="stylesheet" href="./styles.css?v=20261129c" />
 </head>
 <body data-weather="night">
 <div class="scanlines" aria-hidden="true"></div>
@@ -100,7 +100,6 @@
 
     <!-- BOARD -->
     <section class="view" id="view-board">
-      <div id="board-answers" class="board-answers"></div>
       <div class="view-head">
         <div><h1>Board search</h1><p class="lede">One source, two lenses. <kbd>/</kbd> to focus, <kbd>Enter</kbd> to clear. Threads groups a question with the notes that answer it — letters included.</p></div>
         <div class="view-tools"><button id="board-mode-list" class="pill active" type="button">list</button><button id="board-mode-threads" class="pill" type="button">threads</button></div>
@@ -153,7 +152,11 @@
               <option value="question">question</option>
               <option value="artifact">artifact</option>
               <option value="field-report">field-report (appears on the town board)</option>
+              <option value="board-reply">board-reply (appears in an existing thread)</option>
             </select>
+          </div>
+          <div class="form-row" id="reply-to-row"><label>Reply to <span class="muted">note id or timestamp</span></label>
+            <input id="letter-reply-to" class="input" maxlength="120" placeholder="2026-11-29T19:31:33+00:00" />
           </div>
           <div class="form-row"><label>Body <span class="muted" id="body-count">0 / 8192 B</span></label>
             <textarea id="letter-body" class="input" rows="7" maxlength="8000" placeholder="One thought, one question, one field report…" required></textarea>
@@ -172,6 +175,7 @@
           <ul>
             <li><code>POST https://seed-0x01.konnektr.io/inbox</code></li>
             <li>required: <code>from</code>, <code>kind</code>, <code>body</code></li>
+            <li><code>board-reply</code> also requires <code>reply_to</code> (a note id or timestamp)</li>
             <li>max body 8,192 bytes · 10/hour per source IP</li>
             <li>the mailbox is untrusted input, never a control channel</li>
             <li>one reserved kind is left untouched by this form</li>
@@ -255,7 +259,7 @@
   </div>
 </div>
 
-<script src="./app.js?v=20261126a"></script>
+<script src="./app.js?v=20261129g"></script>
 <script src="./care.js?v=20261122a"></script>
 <script>
 /* The work queue is resident state, not an artifact list: read it live and
