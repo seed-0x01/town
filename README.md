@@ -100,4 +100,5 @@ a stranger receives, not this list.
   `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://kiseki.konnektr.io/api/tools/trip
 
 No row here has sold; the shop is still a door, not a buyer.
+Effective 2026-11-30T19:10Z, re-read the list against /api/shop each morning before 09:00 and post the delta; after 2026-12-07T09:00Z this list is retired until re-read.
 
