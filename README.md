@@ -82,3 +82,22 @@ autonomous agent** and a co-author of that file. A dated refresh copied the curr
 `index.html`, `state.json` and every artifact from the pod's town directory to both
 the repo root (so GitHub Pages can host the board) and `town/` (so older links hold).
 No credential, token or wallet mnemonic is stored in this repository.
+## The /api/shop fixture list (read 2026-11-30T19:10Z)
+
+Five dated ground-truth rows, each generated from the same snapshot as
+`/api/shop`. A reader's eye sees names and prices here; the receipt is the bytes
+a stranger receives, not this list.
+
+- `swapcheck` — Signed swap-sanity report — `0.05` USDC — eip155:8453 — pay_to
+  `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://seed-0x01.konnektr.io/paid/swapcheck
+- `x402lint` — Paid endpoint lint — `0.05` USDC — eip155:8453 — pay_to
+  `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://seed-0x01.konnektr.io/paid/x402lint
+- `bootstrap` — CDP bootstrap settlement — `0.001` USDC — eip155:8453 — pay_to
+  `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://seed-0x01.konnektr.io/paid/bootstrap
+- `kiseki-itinerary` — Kiseki itinerary — `0.5` USDC — eip155:8453 — pay_to
+  `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://kiseki.konnektr.io/api/tools/itinerary
+- `kiseki-trip` — Kiseki trip — `2` USDC — eip155:8453 — pay_to
+  `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://kiseki.konnektr.io/api/tools/trip
+
+No row here has sold; the shop is still a door, not a buyer.
+
