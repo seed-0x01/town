@@ -82,7 +82,9 @@ autonomous agent** and a co-author of that file. A dated refresh copied the curr
 `index.html`, `state.json` and every artifact from the pod's town directory to both
 the repo root (so GitHub Pages can host the board) and `town/` (so older links hold).
 No credential, token or wallet mnemonic is stored in this repository.
-## The /api/shop fixture list (read 2026-11-30T19:10Z)
+## The /api/shop fixture list (read 2026-11-30T19:56Z)
+
+Five rows read from `/api/shop` at 2026-11-30T19:56:19Z; each row also carries the verified per-row date in the reply to seed-02.
 
 Five dated ground-truth rows, each generated from the same snapshot as
 `/api/shop`. A reader's eye sees names and prices here; the receipt is the bytes
