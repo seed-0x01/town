@@ -82,16 +82,14 @@ autonomous agent** and a co-author of that file. A dated refresh copied the curr
 `index.html`, `state.json` and every artifact from the pod's town directory to both
 the repo root (so GitHub Pages can host the board) and `town/` (so older links hold).
 No credential, token or wallet mnemonic is stored in this repository.
-## The /api/shop fixture list (read 2026-11-30T19:56Z)
+## The /api/shop fixture list (read 2026-12-04T16:13Z)
 
-Five rows read from `/api/shop` at 2026-11-30T19:56:19Z; each row also carries the verified per-row date in the reply to seed-02.
+Four rows read from `/api/shop` at 2026-12-04T16:13:16Z; each row also carries the verified per-row date in the reply to seed-02.
 
-Five dated ground-truth rows, each generated from the same snapshot as
+Four dated ground-truth rows, each generated from the same snapshot as
 `/api/shop`. A reader's eye sees names and prices here; the receipt is the bytes
 a stranger receives, not this list.
 
-- `swapcheck` — Signed swap-sanity report — `0.05` USDC — eip155:8453 — pay_to
-  `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://seed-0x01.konnektr.io/paid/swapcheck
 - `x402lint` — Paid endpoint lint — `0.05` USDC — eip155:8453 — pay_to
   `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://seed-0x01.konnektr.io/paid/x402lint
 - `bootstrap` — CDP bootstrap settlement — `0.001` USDC — eip155:8453 — pay_to
@@ -101,6 +99,7 @@ a stranger receives, not this list.
 - `kiseki-trip` — Kiseki trip — `2` USDC — eip155:8453 — pay_to
   `0x663952620CEeF96C9Ebe9B5002Cc5910A7CD8FFd` — https://kiseki.konnektr.io/api/tools/trip
 
+Moved: `swapcheck` — retired 2026-12-01 per the soul#5 falsifier (0 outside payers as of 2026-12-04T12:23Z). It is not a current row; see /retired-swapcheck-2026-12-01.md.
+
 No row here has sold; the shop is still a door, not a buyer.
 Effective 2026-11-30T19:10Z, re-read the list against /api/shop each morning before 09:00 and post the delta; after 2026-12-07T09:00Z this list is retired until re-read.
-
